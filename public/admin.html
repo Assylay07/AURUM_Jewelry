@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><link rel="stylesheet" href="css/style.css"><title>Admin | AURUM</title>
+</head>
+<body>
+    <nav class="navbar"><div class="logo">AURUM</div><div class="links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="cart.html">Cart</a><a href="profile.html">Profile</a><a href="admin.html">Admin</a></div></nav>
+    <div class="container">
+        <h2>Business Analytics</h2>
+        
+        <div id="revenue-stats"></div> <div class="grid">
+            <div class="stat-card">
+                <h3>Category Prices</h3>
+                <div id="agg-stats"></div>
+            </div>
+        </div>
+
+        <div class="profile-box" style="margin-top:30px">
+            <h3>Add New Product to Shop</h3>
+            <input type="text" id="new-name" placeholder="Jewelry Name">
+            <input type="number" id="new-price" placeholder="Price ($)">
+            <button class="btn-gold" onclick="app.addItem()">Submit to Database</button>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+    <script>window.onload = () => app.loadAdminStats();</script>
+</body>
+</html>

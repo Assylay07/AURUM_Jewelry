@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><title>Shop | Jewelry</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar"><div class="logo">AURUM</div><div class="links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="cart.html">Cart</a><a href="profile.html">Profile</a><a href="admin.html">Admin</a></div></nav>
+    <div class="container">
+        <h2>Our Collection</h2>
+        <div class="filters">
+            <input type="text" id="search" placeholder="Search jewelry..." oninput="app.searchProducts()">
+        </div>
+        <div id="product-grid" class="grid"></div>
+    </div>
+    <script src="js/main.js"></script>
+    <script>window.onload = () => app.loadCatalog();</script>
+</body>
+</html>

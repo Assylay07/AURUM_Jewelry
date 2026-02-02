@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"><link rel="stylesheet" href="css/style.css"><title>Shopping Cart</title></head>
+<body>
+    <nav class="navbar"><div class="logo">AURUM</div><div class="links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="cart.html">Cart</a><a href="profile.html">Profile</a><a href="admin.html">Admin</a></div></nav>
+    <div class="container">
+        <h2>Your Shopping Bag</h2>
+        <div id="cart-items"></div>
+        <div class="total-section" id="cart-total"></div>
+        <button class="btn-gold" onclick="app.checkout()">Place Order</button>
+    </div>
+    <script src="js/main.js"></script>
+    <script>window.onload = () => app.loadCart();</script>
+</body>
+</html>
